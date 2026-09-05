@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200" role="img" aria-label="Zero-i00 logo">
+<style>
+@keyframes orb1{0%{transform:rotate(0deg)}12%,100%{transform:rotate(360deg)}}
+@keyframes orb2{0%,1%{transform:rotate(0deg)}13%,100%{transform:rotate(360deg)}}
+@keyframes orb3{0%,2%{transform:rotate(0deg)}14%,100%{transform:rotate(360deg)}}
+@keyframes orb4{0%,3%{transform:rotate(0deg)}15%,100%{transform:rotate(360deg)}}
+@keyframes barA{0%,14%{stroke-dashoffset:56.5;stroke-width:6.6}30%,86%{stroke-dashoffset:0;stroke-width:9.5}96%,100%{stroke-dashoffset:56.5;stroke-width:6.6}}
+@keyframes barB{0%,18%{stroke-dashoffset:56.5;stroke-width:6.6}34%,82%{stroke-dashoffset:0;stroke-width:9.5}90%,100%{stroke-dashoffset:56.5;stroke-width:6.6}}
+@keyframes floatY{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+.o1,.o2,.o3,.o4{transform-box:view-box;transform-origin:100px 100px}
+.o1{animation:orb1 14s cubic-bezier(.5,0,.5,1) infinite}
+.o2{animation:orb2 14s cubic-bezier(.5,0,.5,1) infinite}
+.o3{animation:orb3 14s cubic-bezier(.5,0,.5,1) infinite}
+.o4{animation:orb4 14s cubic-bezier(.5,0,.5,1) infinite}
+.barA{animation:barA 14s cubic-bezier(.16,.8,.24,1) infinite}
+.barB{animation:barB 14s cubic-bezier(.16,.8,.24,1) infinite}
+.mark{animation:floatY 7s ease-in-out infinite}
+</style>
+<rect width="200" height="200" rx="24" fill="#faf8f5"/>
+<g class="mark">
+  <circle cx="100" cy="100" r="88" fill="none" stroke="#eda210" stroke-opacity="0.35" stroke-width="1.5"/>
+  <g class="o1"><g transform="translate(100,100) scale(1.4246) translate(-69,-69)"><circle cx="92.85" cy="32.15" r="3.3" fill="#eda210"/></g></g>
+  <g class="o3"><g transform="translate(100,100) scale(1.4246) translate(-69,-69)"><path class="barA" d="M85.5 39.5 L45.5 79.5" stroke="#eda210" stroke-width="9.5" stroke-linecap="round" fill="none" stroke-dasharray="56.6 400"/></g></g>
+  <g class="o2"><g transform="translate(100,100) scale(1.4246) translate(-69,-69)"><circle cx="45.15" cy="105.85" r="3.3" fill="#cc5b33"/></g></g>
+  <g class="o4"><g transform="translate(100,100) scale(1.4246) translate(-69,-69)"><path class="barB" d="M52.5 98.5 L92.5 58.5" stroke="#cc5b33" stroke-width="9.5" stroke-linecap="round" fill="none" stroke-dasharray="56.6 400"/></g></g>
+</g>
+</svg>

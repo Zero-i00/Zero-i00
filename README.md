@@ -18,7 +18,7 @@ My big goal is to build an educational platform where anyone can:
 - systematically level up the skills they already have
 - try a new field and understand whether it's for them
 
-I write about all of it in my Telegram channel — [@soft_stack](https://t.me/soft_stack).
+I write about all of it in my Telegram channel — [@soft_stack](https://t.me/soft_stack) — and on my YouTube channel [@soft-stack](https://www.youtube.com/@soft-stack).
 
 ### Projects I'm building
 
@@ -60,5 +60,6 @@ I'm always up for talking about frontend and backend architecture, design system
 <p>
   <a href="https://t.me/soft_stack"><img src="https://img.shields.io/badge/Telegram_channel-@soft__stack-cc5b33?style=flat-square&logo=telegram&logoColor=white" alt="Telegram channel @soft_stack"></a>
   <a href="https://t.me/Zero_i00"><img src="https://img.shields.io/badge/Telegram-@Zero__i00-eda210?style=flat-square&logo=telegram&logoColor=white" alt="Telegram @Zero_i00"></a>
+  <a href="https://www.youtube.com/@soft-stack"><img src="https://img.shields.io/badge/YouTube-@soft--stack-cc5b33?style=flat-square&logo=youtube&logoColor=white" alt="YouTube @soft-stack"></a>
   <a href="mailto:softstack.space@yandex.ru"><img src="https://img.shields.io/badge/Email-softstack.space@yandex.ru-8a8d93?style=flat-square&logo=maildotru&logoColor=white" alt="Email"></a>
 </p>

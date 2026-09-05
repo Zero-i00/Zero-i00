@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-    <img src="assets/hero-light.svg" alt="Artem Shaydullin — Full Stack Engineer" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/dark/hero.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/light/hero.svg">
+    <img src="assets/light/hero.svg" alt="Artem Shaydullin — Full Stack Engineer" width="100%">
   </picture>
 </p>
 
@@ -22,40 +22,35 @@ I write about all of it in my Telegram channel — [@soft_stack](https://t.me/so
 
 ### Projects I'm building
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**[soft-http](https://github.com/Zero-i00/soft-http)**
-
-Async-first, fully typed Python HTTP client on aiohttp — typed responses, first-class hooks, and built-in retry.
-
-<code>Python</code> <code>aiohttp</code> <code>asyncio</code>
-
-</td>
-<td width="50%" valign="top">
-
-**soft-tutor** <sub>in progress</sub>
-
-A CRM system for tutors.
-
-</td>
-</tr>
-</table>
+<p>
+  <a href="https://github.com/Zero-i00/soft-http">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/dark/card-soft-http.svg">
+      <source media="(prefers-color-scheme: light)" srcset="assets/light/card-soft-http.svg">
+      <img src="assets/light/card-soft-http.svg" alt="soft-http — async-first, fully typed Python HTTP client on aiohttp" width="40%">
+    </picture>
+  </a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/dark/card-soft-tutor.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/light/card-soft-tutor.svg">
+    <img src="assets/light/card-soft-tutor.svg" alt="soft-tutor, in progress — a CRM system for tutors" width="40%">
+  </picture>
+</p>
 
 ### What I work with
 
-| | |
-| --- | --- |
-| **Languages** | <img src="https://skillicons.dev/icons?i=ts,python&theme=light" height="40" alt="TypeScript, Python"> |
-| **Frontend** | <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind&theme=light" height="40" alt="React, Next.js, Tailwind CSS"> <sub>React Native &middot; Zustand &middot; TanStack Query</sub> |
-| **Backend & data** | <img src="https://skillicons.dev/icons?i=fastapi,nodejs,postgres&theme=light" height="40" alt="FastAPI, Node.js, PostgreSQL"> <sub>SQLAlchemy &middot; WebSocket</sub> |
-| **Infra** | <img src="https://skillicons.dev/icons?i=docker&theme=light" height="40" alt="Docker"> <sub>CI/CD</sub> |
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/dark/stack.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/light/stack.svg">
+    <img src="assets/light/stack.svg" alt="Languages: TypeScript, Python. Frontend: React, Next.js, Tailwind CSS, React Native, Zustand, TanStack Query. Backend and data: FastAPI, Node.js, PostgreSQL, SQLAlchemy, WebSocket. Infra: Docker, CI/CD" width="100%">
+  </picture>
+</p>
 
 ### Activity
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/cc5b33/Zero-i00" alt="Contribution chart for the last year" width="100%">
+  <img src="https://ghchart.rshah.org/cc5b33/Zero-i00" alt="Contribution chart for the last year">
 </p>
 
 ### Say hi

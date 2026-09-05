@@ -1,1 +1,10 @@
 .idea
+# agent/tooling state
+.omc/
+.claude/
+.cursor/
+.aider*
+.vscode/
+
+# OS
+.DS_Store
